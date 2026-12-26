@@ -1,1 +1,3 @@
-/home/user/Doubao/chats/38460422227775490/media-watchlist/site/README.md
+# 观影清单静态页面
+
+同一个 index.html 链接；每周清单更新后刷新查看最新快照。
